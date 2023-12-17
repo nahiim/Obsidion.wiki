@@ -12,7 +12,7 @@ Sprite ball = Sprite("res/smile.jpg");
 ball.setProjection(ortho_camera.getProjectionMatrix());
 ball.scale(100.0f, 100.0f);
 ```
-Note: You must scale the sprite on initialisation otherwise it is infinitessimally small.
+Note: You need scale the sprite on initialisation otherwise it is only one unit big and you won't see it.
 
 You can transform the sprite with `translate`, `rotate` and `scale` methods:
 ```
